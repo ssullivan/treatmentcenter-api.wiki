@@ -1,1 +1,3 @@
 All data for this service is sourced from [Samsha](https://www.samhsa.gov/). They have a spreadsheet form of their data that provides a list of all locations and their services, as well as a list of all categories/services that Samsha tracks.
+
+An example of the raw spreadsheet data can be found [here](https://github.com/ssullivan/treatmentcenter-api/blob/master/data/samsha/Behavioral_Health_Treament_Facility_listing_2018_04_06_162630.xlsx.gz)

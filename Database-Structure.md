@@ -11,7 +11,8 @@
 
 ## Redis
 
-The following is a description of the redis key structure.
+The following is a description of the redis key structure. This in the process of being changed with the introduction
+of a feed id. The feed id will be used to partition the data based on the day the SAMSHA data was loaded. 
 
 
 

@@ -7,6 +7,10 @@
 ## Redis
 
 The following is a description of the redis key structure.
+### How ids are generated for locations/facilities
+| Key | Type | Description |
+|-----|------|-------------|
+| `treatment:facilities:counter`  | Key  | This is incremented every time a location is added |
 
 ### How locations/facilities are stored
 

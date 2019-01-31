@@ -1,1 +1,1 @@
-All data for this service is sourced from [[Samsha]](https://www.samhsa.gov/). They have a spreadsheet form of their data that provides a list of all locations and their services, as well as a list of all categories/services that Samsha tracks.
+All data for this service is sourced from [Samsha](https://www.samhsa.gov/). They have a spreadsheet form of their data that provides a list of all locations and their services, as well as a list of all categories/services that Samsha tracks.

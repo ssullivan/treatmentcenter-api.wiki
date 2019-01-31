@@ -10,7 +10,7 @@ The following is a description of the redis key structure.
 ### How ids are generated for locations/facilities
 | Key | Type | Description |
 |-----|------|-------------|
-| `treatment:facilities:counter`  | Key  | This is incremented every time a location is added |
+| `treatment:facilities:counter`  | [incr](https://redis.io/commands/incr) | This is incremented every time a location is added |
 
 ### How locations/facilities are stored
 
@@ -37,4 +37,4 @@ Each search request to the API will get assigned a unique identifier for the dur
 
 | Key | Type | Description |
 | ----|------| ------------|
-|`search:counter` | key|  Several of the searches rely on zinterstore methods. This is used to provide a uniq id to each request |
+|`search:counter` | [incr](https://redis.io/commands/incr) |  Several of the searches rely on zinterstore methods. This is used to provide a uniq id to each request |

@@ -18,8 +18,12 @@ The following is a description of the redis key structure.
 |`treatment:facilities:{id}`| hmap | Stores the key/values for the facility. id is a long |
 
 ### How service codes are stored
+| Key | Type | Description |
+|`treatment:services` | hset | The field name is the `service code` and the value is `json` |
 
 ### How category codes are stored
+| Key | Type | Description |
+|`treatment:categories` | hset | The field name is the `category code` and the value is `json` |
 
 ### Searching Redis
 
